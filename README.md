@@ -1,5 +1,7 @@
 # CinematicCard MCP Server — Public Integration Guide
 
+[![mcptry](https://mcptry.com/badge/com.cinematiccard/cinematiccard)](https://mcptry.com/servers/com.cinematiccard/cinematiccard)
+
 Public documentation, protocol guide, and request/response examples for the **CinematicCard** Model Context Protocol server (`com.cinematiccard/cinematiccard`).
 
 - **MCP Endpoint (Streamable HTTP):** `https://cinematiccard.com/api/ucp/mcp`
